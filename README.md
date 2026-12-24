@@ -26,7 +26,6 @@ Malleswari Kakunuri
 
 ## Dashboard
 
-![Student-dashboard.png](student-dashboard.png)
-
+![Student Dashboard](Student-Dashboard.png)
 
 
