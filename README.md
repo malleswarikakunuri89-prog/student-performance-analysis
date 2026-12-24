@@ -24,6 +24,9 @@ Author
 
 Malleswari Kakunuri
 
+## Dashboard
+
+![Student Dashboard](student-dashboard.png)
 
 
 
